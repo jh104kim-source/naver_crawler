@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+
+# Distribution / Build
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# Output
+*.csv
+*.log
